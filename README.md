@@ -1,2 +1,47 @@
-# smt-offline-programming-assistant
-Public bilingual project documentation and development updates for an independent SMT offline programming assistant. Source code and production files remain private.
+# SMT Offline Programming Assistant | SMT 离线编程助手
+
+> **Development preview / 开发测试阶段** · R1.5.7 TEST · Not production-ready / 尚未达到生产验证条件
+
+## 项目简介
+
+面向 SMT 工程师的离线编程辅助工具，目标是减少从 CAD、Gerber、BOM 和原生程序资料整理到贴装程序准备的重复操作。我们正在探索与 FUJI NEXIM 工作流程的兼容性；本项目是独立开发项目，并非 FUJI 官方产品。
+
+### 当前开发进度
+
+- 资料导入：CAD、Gerber、BOM（主料与 AVL 替代料）及原生 JOB 的辅助解析。
+- 图形工作台：坐标与焊盘叠图、自动对齐候选、旋转镜像、工程师手动调整及 Mark 管理。
+- 拼板辅助：子板独立标识、横向或竖向 Z 字编号、子板坐标及 Mark 复制。
+- 工程资源库：料号、外形、贴装头、吸嘴、飞达及产线配置等辅助维护。
+- 测试版：Windows x64 离线安装、中文 / English / Tiếng Việt 界面。
+- JOB 兼容性验证：一个诊断文件已能导入 NEXIM，但坐标、Mark 等关键内容未显示；后续 TOP 拼板诊断文件仍待实际验证。**不用于现场生产。**
+
+### 后续方向
+
+完善 JOB 数据完整性和关联校验、进一步简化向导、提高大拼板响应性能，并通过真实设备软件中的导入、核对和工程师评审验证。当前核心开发暂缓，等待下一步验证安排。
+
+## Project overview
+
+An independent offline programming assistant for SMT engineers, designed to simplify preparation of CAD, Gerber, BOM and native program data. Compatibility with workflows involving FUJI NEXIM is under investigation. This is not an official FUJI product.
+
+### Development progress
+
+- Data preparation: CAD, Gerber, BOM and AVL handling, and auxiliary parsing of native JOB files.
+- Visual workbench: placement-to-pad overlay, alignment candidates, rotation, reflection, manual adjustment and Mark management.
+- Panel preparation: board-aware identities, horizontal or vertical Z-order numbering and board/Mark duplication.
+- Engineering libraries: part, package, placement-head, nozzle, feeder and production-line configuration maintenance.
+- Test build: offline Windows x64 installation, with Chinese, English and Vietnamese UI options.
+- JOB validation: a diagnostic file imported into NEXIM, but key content such as placements and Marks did not display. A subsequent TOP panel diagnostic awaits real-system verification. **Not for production use.**
+
+### Roadmap
+
+Improve data integrity and association checks, simplify the workflow, improve large-panel responsiveness, and validate in the target equipment software with engineer review. Core development is currently paused pending the next validation stage.
+
+## Project status / 项目状态
+
+This repository is for public documentation and development updates only. It does not contain source code, installers, production data, native JOB files or proprietary third-party material. No open-source software release or software license is granted here.
+
+本仓库仅用于公开项目介绍及开发进展，不提供源码、安装包、生产资料、原生 JOB 文件或第三方专有资料，不代表软件已开源或已获授权用于生产。
+
+[SMT-TechShare 技术讨论 / Project development discussion](https://www.smt-techshare.com/forum/nexim-offline-programming-development.html)
+
+持续开发中，敬请期待。 / Further updates will follow.
