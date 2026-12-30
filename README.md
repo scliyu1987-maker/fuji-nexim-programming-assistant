@@ -36,6 +36,28 @@ An independent offline programming assistant for SMT engineers, designed to simp
 
 Improve data integrity and association checks, simplify the workflow, improve large-panel responsiveness, and validate in the target equipment software with engineer review. Core development is currently paused pending the next validation stage.
 
+## 界面预览 / Interface previews
+
+以下为 R1.5.7 源码在隔离的 Qt 开发测试环境中实际渲染的界面截图，使用项目自带的虚构 2×2 拼板、坐标、Gerber、BOM 和 Mark 数据。不是客户产品，也不是 Windows/NEXIM 现场验收截图。
+
+The following screenshots are genuine R1.5.7 interface renders in an isolated Qt development-test environment using entirely synthetic panel, CAD, Gerber, BOM and Mark data. They are not customer product data or evidence of Windows/NEXIM production acceptance.
+
+**编程工作台 / Programming workbench**
+
+![Synthetic workbench, R1.5.7](docs/images/workbench.png)
+
+**BOM 与 AVL 替代料 / BOM and AVL review**
+
+![Synthetic BOM and AVL review, R1.5.7](docs/images/bom-avl.png)
+
+**Mark 审核 / Mark review**
+
+![Synthetic Mark review, R1.5.7](docs/images/mark-review.png)
+
+### 开发日志 / Development log
+
+[2026-12-30：R1.5.7 界面与模拟资料复核 / Interface and synthetic-data review](docs/2026-12-30-development-log.md)
+
 ## Project status / 项目状态
 
 This repository is for public documentation and development updates only. It does not contain source code, installers, production data, native JOB files or proprietary third-party material. No open-source software release or software license is granted here.
