@@ -1,0 +1,4 @@
+reference,x_mm,y_mm,rotation_deg,side
+R001,2.50,4.00,0,TOP
+R001,NaN,5.10,360,LEFT
+C2,6.00,8.00,180

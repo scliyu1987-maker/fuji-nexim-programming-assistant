@@ -1,4 +1,4 @@
-# SMT Offline Programming Assistant | SMT 离线编程助手
+# FUJI Nexim Programming Assistant | FUJI Nexim 离线编程助手
 
 > **Development preview / 开发测试阶段** · R1.5.7 TEST · Not production-ready / 尚未达到生产验证条件
 
@@ -58,11 +58,15 @@ The following screenshots are genuine R1.5.7 interface renders in an isolated Qt
 
 [2026-12-30：R1.5.7 界面与模拟资料复核 / Interface and synthetic-data review](docs/2026-12-30-development-log.md)
 
+## 非核心示例 / Non-core examples
+
+[CSV 坐标与 BOM 校验 示例 / CSV placement and BOM validation example](examples/csv-validation/README.md) — 独立编写的通用只读 Python 工具，含合成测试数据及 25 项测试；不包含真实 JOB 逻辑或生产文件。 Standalone read-only Python example with synthetic fixtures and 25 tests; no native JOB logic or production files.
+
 ## Project status / 项目状态
 
-This repository is for public documentation and development updates only. It does not contain source code, installers, production data, native JOB files or proprietary third-party material. No open-source software release or software license is granted here.
+This repository contains public documentation, development updates and selected non-core educational examples only. Core application source, installers, production data, native JOB files and proprietary third-party material remain private. No license to the core application is granted; this is not a production or official FUJI software release.
 
-本仓库仅用于公开项目介绍及开发进展，不提供源码、安装包、生产资料、原生 JOB 文件或第三方专有资料，不代表软件已开源或已获授权用于生产。
+本仓库仅公开项目介绍、开发进展及独立非核心教学示例。核心源码、安装包、生产资料、原生 JOB 文件与第三方专有资料仍保持私有，不代表软件已开源、获得 FUJI 官方授权或已通过生产验证。
 
 [SMT-TechShare 技术讨论 / Project development discussion](https://www.smt-techshare.com/forum/nexim-offline-programming-development.html)
 
